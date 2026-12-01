@@ -3,17 +3,19 @@
   "generation": "ready",
   "notifications": {
     "email": {
-      "status": "unknown",
-      "reason": "reserved_before_send",
-      "reservation": "a51536d3510e4b49913f502c9503284d"
+      "status": "sent"
     },
     "telegram": {
-      "status": "unknown",
-      "reason": "reserved_before_send",
-      "reservation": "a51536d3510e4b49913f502c9503284d"
+      "status": "sent",
+      "sent_parts": 2,
+      "message_ids": [
+        1724,
+        1725
+      ],
+      "attempts": 2
     }
   },
-  "updated_at": "2026-12-01T10:09:46.204404+00:00",
+  "updated_at": "2026-12-01T10:09:54.138950+00:00",
   "sources": [
     {
       "source": "x:AnthropicAI",
