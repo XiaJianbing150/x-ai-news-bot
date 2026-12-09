@@ -1,8 +1,19 @@
 {
   "date": "2026-12-09",
   "generation": "ready",
-  "notifications": {},
-  "updated_at": "2026-12-09T06:03:54.616698+00:00",
+  "notifications": {
+    "email": {
+      "status": "unknown",
+      "reason": "reserved_before_send",
+      "reservation": "f0b55f5d15b446a282bada5ec48b9ff3"
+    },
+    "telegram": {
+      "status": "unknown",
+      "reason": "reserved_before_send",
+      "reservation": "f0b55f5d15b446a282bada5ec48b9ff3"
+    }
+  },
+  "updated_at": "2026-12-09T06:03:56.120648+00:00",
   "sources": [
     {
       "source": "x:AnthropicAI",
